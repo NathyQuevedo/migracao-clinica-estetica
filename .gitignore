@@ -1,0 +1,30 @@
+
+```
+# Dependências
+node_modules/
+npm-debug.log*
+
+# Build
+dist/
+
+# Configurações sensíveis
+.env
+src/config.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Banco de dados
+*.sql
+*.db
